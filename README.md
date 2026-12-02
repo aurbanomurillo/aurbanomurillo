@@ -20,20 +20,27 @@ I like building things that turn maths into something you can run, test and see:
 
 ## 🔭 Right now
 
-- 🎮 **Jugar con la Mirada** — building games that people with reduced mobility play with their eyes, in a 10+ person team at the Indifferent Minds Foundation (Microsoft-funded). I wrote the Connect 4 computer opponent and fixed the shared eye-tracking input.
-- ⚽ **World Cup 2026 Analytics** — turning messy football data from many sources into clean tables and interactive dashboards (university project, team of 2).
-- 📚 Second year of Mathematical Engineering & AI at ICAI.
+- 🎮 **Jugar con la Mirada** — games that people with reduced mobility play with their eyes, built by a 10+ person team at the Indifferent Minds Foundation (Microsoft-funded). I wrote the Connect 4 computer opponent and fixed the shared eye-tracking input.
+- 🌀 **Lü attractor** — studying a chaotic system (a cousin of the famous Lorenz "butterfly") with MATLAB simulations, a written report and a talk, in a team of 4.
+- 🐧 **Flask app on Alpine Linux** — deploying a machine learning web app on a bare Linux virtual machine with Bash and Python scripts, from installing packages to launching it.
+- ⚽ **World Cup 2026 Analytics** — turning messy football data from many sources into clean tables and interactive dashboards, in a team of 2.
 
-## 🛠️ Featured projects
+## 🛠️ Projects
 
 | Project | What it is |
 |---|---|
 | [**BabyBloomberg**](https://github.com/aurbanomurillo/BabyBloomberg) 📈 | A desktop app to test trading ideas on past stock market data (S&P 500). You design a strategy, run it on history and compare it with simply buying and holding. Main lesson: strategies that look great on paper often end up far behind buy-and-hold, so risk and realism matter more than clever rules. |
 | [**Mental Health in Tech (EY hackathon)**](https://github.com/aurbanomurillo/EY-mental-health-ml-challenge) 🧠 | One-week hackathon, team of 3. From a survey of 1,433 tech workers we built models, written from scratch, that flag who may be at risk of a mental health disorder, and found that family history was the strongest warning sign. |
 | **SENTINEL (Moeve hackathon, finalist)** 🛡️ | 24-hour hackathon; selected from 130 applicants and reached the final. A mobile app that tells refinery workers whether a task is safe to start when several jobs happen at once: *Yes / Wait / No*. I designed the solution and built the backend. *(private repo)* |
+| **Jugar con la Mirada** 🎮 | Eye-controlled games for people with reduced mobility (Indifferent Minds Foundation, Microsoft-funded). I built the Connect 4 opponent, which looks several moves ahead to pick its play, and fixed bugs in the shared eye-tracking controls. *(private repo)* |
+| **World Cup 2026 Analytics** ⚽ | Nine raw football datasets, with about 10,000 rows and 11 different date formats, cleaned into 3 tidy tables and turned into interactive charts and a Power BI dashboard. *(private repo, course project, team of 2)* |
+| **RSA & Modular Arithmetic Library** 🔐 | A number-theory library and the RSA encryption system built from zero, plus a small encrypted chat, fast enough to break 17-digit keys in under 4 seconds. *(private repo, course project, team of 2)* |
+| **Lü Attractor** 🌀 | Simulating a chaotic system in MATLAB to see how tiny changes in the starting point lead to completely different paths, with a full report in LaTeX. *(private repo, course project, team of 4)* |
+| **Flask on Alpine Linux** 🐧 | Scripts that set up a bare Alpine Linux machine, deploy a machine learning web app on it and feed it real location data. *(private repo, Operating Systems course project)* |
+| [**Weather Statistics: Inference**](https://github.com/aurbanomurillo/t2_inferencia_estadistica) 🌦️ | Twelve years of daily temperature, sunshine and rain data, used to test hypotheses, fit distributions and run simulations in Jupyter. *(course project)* |
+| [**Weather Statistics: Descriptive**](https://github.com/AlbertoRodvic/t1_estadistica_descriptiva) 🌡️ | The first part: exploring and summarising the same weather data across 10 areas, with charts and a final report. *(course project with classmates)* |
 | [**Pathfinding Algorithms Lab**](https://github.com/aurbanomurillo/labs) 🧭 | Classic maze-solving algorithms written from scratch and raced against each other on randomly generated mazes. |
 | [**Binary & Red-Black Trees**](https://github.com/aurbanomurillo/BinaryAndRedBackTree) 🌳 | Two classic data structures built from scratch and tested on the full Spanish dictionary (RAE word list). |
-| **RSA & Modular Arithmetic Library** 🔐 | A number-theory library and the RSA encryption system built from zero, fast enough to break 17-digit keys in under 4 seconds. *(private repo, course project with a classmate)* |
 | [**SpinToro**](https://github.com/aurbanomurillo/SpinToro) 🍩 | The famous spinning ASCII donut, drawn from pure maths, plus an exporter that turns it into a Full HD video wallpaper. Just for fun. |
 
 ## 🏆 Highlights
