@@ -23,6 +23,8 @@ I like building things that turn maths into something you can run, test and see:
 - 🎮 **Jugar con la Mirada** — games that people with reduced mobility play with their eyes, built by a 10+ person team at the Indifferent Minds Foundation (Microsoft-funded). I wrote the Connect 4 computer opponent and fixed the shared eye-tracking input.
 - 🌀 **Lü attractor** — studying a chaotic system (a cousin of the famous Lorenz "butterfly") with MATLAB simulations, a written report and a talk, in a team of 4.
 - 🐧 **Flask app on Alpine Linux** — deploying a machine learning web app on a bare Linux virtual machine with Bash and Python scripts, from installing packages to launching it.
+- 🔐 **RSA encrypter** — a number-theory library and RSA encryption built from zero, plus a small encrypted chat, in a team of 2.
+- 🗺️ **Madrid GPS** — a route finder that turns Madrid's street map into a graph and finds the shortest way between two addresses, with a classmate.
 - ⚽ **World Cup 2026 Analytics** — turning messy football data from many sources into clean tables and interactive dashboards, in a team of 2.
 
 ## 🛠️ Projects
@@ -34,7 +36,8 @@ I like building things that turn maths into something you can run, test and see:
 | **SENTINEL (Moeve hackathon, finalist)** 🛡️ | 24-hour hackathon; selected from 130 applicants and reached the final. A mobile app that tells refinery workers whether a task is safe to start when several jobs happen at once: *Yes / Wait / No*. I designed the solution and built the backend. *(private repo)* |
 | **Jugar con la Mirada** 🎮 | Eye-controlled games for people with reduced mobility (Indifferent Minds Foundation, Microsoft-funded). I built the Connect 4 opponent, which looks several moves ahead to pick its play, and fixed bugs in the shared eye-tracking controls. *(private repo)* |
 | **World Cup 2026 Analytics** ⚽ | Nine raw football datasets, with about 10,000 rows and 11 different date formats, cleaned into 3 tidy tables and turned into interactive charts and a Power BI dashboard. *(private repo, course project, team of 2)* |
-| **RSA & Modular Arithmetic Library** 🔐 | A number-theory library and the RSA encryption system built from zero, plus a small encrypted chat, fast enough to break 17-digit keys in under 4 seconds. *(private repo, course project, team of 2)* |
+| **RSA & Modular Arithmetic Library** 🔐 | A number-theory library and the RSA encryption system built from zero, plus a small encrypted chat, fast enough to break 17-digit keys in under 4 seconds. *(private repo, Discrete Mathematics course project, team of 2)* |
+| **Madrid GPS** 🗺️ | A small GPS for Madrid: the city's street map becomes a network of roads and junctions, and classic shortest-path and spanning-tree algorithms find the best route between two addresses. *(private repo, Discrete Mathematics course project, with a classmate)* |
 | **Lü Attractor** 🌀 | Simulating a chaotic system in MATLAB to see how tiny changes in the starting point lead to completely different paths, with a full report in LaTeX. *(private repo, course project, team of 4)* |
 | **Flask on Alpine Linux** 🐧 | Scripts that set up a bare Alpine Linux machine, deploy a machine learning web app on it and feed it real location data. *(private repo, Operating Systems course project)* |
 | [**Weather Statistics: Inference**](https://github.com/aurbanomurillo/t2_inferencia_estadistica) 🌦️ | Twelve years of daily temperature, sunshine and rain data, used to test hypotheses, fit distributions and run simulations in Jupyter. *(course project)* |
